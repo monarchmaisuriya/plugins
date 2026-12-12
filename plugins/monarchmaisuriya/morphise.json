@@ -3,12 +3,12 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/monarchmaisuriya/morphise-paseo-plugin.git",
-    "commit": "f0bbc6871d3ec5989df62018001288452c8ef86b",
-    "tag": "v0.167.3"
+    "commit": "d39e06496ee3e57e52770ac114ad76d9ef67857c",
+    "tag": "v0.168.0"
   },
   "repository": {
     "url": "https://github.com/monarchmaisuriya/morphise-paseo-plugin",
-    "commit": "f0bbc6871d3ec5989df62018001288452c8ef86b"
+    "commit": "d39e06496ee3e57e52770ac114ad76d9ef67857c"
   },
   "categories": [
     "sidebar",
